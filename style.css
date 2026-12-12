@@ -1,0 +1,24 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Trebuchet MS',Verdana,sans-serif;background:#f7f3ea;color:#22301f}
+header{background:#1e3d2f;color:#f7f3ea;padding:26px 5vw;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header svg{width:54px;height:54px}h1{margin:0;font-family:Georgia,serif;font-size:clamp(24px,4vw,38px)}
+.sub{letter-spacing:2px;font-size:11px;text-transform:uppercase;color:#cfe0c8;margin-top:5px}
+main{max-width:1200px;margin:auto;padding:20px 4vw 40px}
+.notice{background:#fff4d6;border:1px solid #d9b45b;padding:11px 15px;margin-bottom:16px;font-size:14px}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr 1fr;gap:10px;background:#fffdf7;border:1px solid #ddd3ba;padding:15px;margin-bottom:16px}
+@media(max-width:900px){.filters{grid-template-columns:1fr 1fr}}
+label{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#6a725f;display:block;margin-bottom:5px}
+input,select{width:100%;padding:10px;border:1px solid #b9bfae;background:#fff;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:#fffdf7;border:1px solid #ddd3ba;overflow:hidden;display:flex;flex-direction:column}
+.card .art{background:#e7eedd}.card svg{width:100%;height:150px;display:block}
+.body{padding:15px;flex:1}.price{font-family:Georgia,serif;font-size:23px;color:#1e3d2f}.meta{color:#66705c;font-size:13px;line-height:1.6}
+.tag{display:inline-block;background:#e7eedd;padding:2px 8px;border-radius:12px;font-size:11px;margin-right:5px}
+.actions{display:flex;gap:8px;padding:0 15px 15px}
+button{cursor:pointer;border:1px solid #1e3d2f;background:#1e3d2f;color:#fff;padding:9px 14px;font:inherit}
+button.ghost{background:transparent;color:#1e3d2f}button.fav-on{background:#b8860b;border-color:#b8860b;color:#fff}
+.empty{padding:36px;text-align:center;color:#66705c;border:1px dashed #b9bfae;background:#fffdf7}
+dialog{border:1px solid #1e3d2f;max-width:620px;width:92vw;padding:0;background:#fffdf7;color:#22301f}
+dialog::backdrop{background:rgba(20,30,20,.55)}.dlg{padding:22px}.dlg h2{font-family:Georgia,serif;margin:0 0 6px}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}@media(max-width:600px){.row{grid-template-columns:1fr}}
+#emiOut{background:#e7eedd;padding:12px;margin-top:12px;font-size:15px}#msg{min-height:20px;color:#9c2b1d;font-size:13px}
+footer{text-align:center;padding:22px;border-top:1px solid #ddd3ba}

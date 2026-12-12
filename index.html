@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#007 Real Estate — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg viewBox="0 0 64 64" aria-label="Real estate logo"><path d="M8 30 L32 8 L56 30" fill="none" stroke="#e8c96a" stroke-width="5"/><rect x="16" y="30" width="32" height="26" fill="none" stroke="#f7f3ea" stroke-width="4"/><rect x="27" y="40" width="10" height="16" fill="#e8c96a"/></svg>
+<div><h1>#007 &nbsp;Real Estate</h1><div class="sub">Intermediate &middot; Homes explorer</div></div>
+</header>
+<main>
+<div class="notice"><strong>SAMPLE DATA:</strong> All listings below are fictional sample data for demonstration. They are not real properties for sale, and prices are illustrative only.</div>
+<section class="filters">
+<div><label for="q">Search area / title</label><input id="q" type="search" placeholder="e.g. Hebbal"></div>
+<div><label for="city">City</label><select id="city"><option value="">All cities</option></select></div>
+<div><label for="type">Type</label><select id="type"><option value="">All types</option><option>Apartment</option><option>Villa</option><option>Plot</option><option>Independent House</option></select></div>
+<div><label for="beds">Min bedrooms</label><select id="beds"><option value="0">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></div>
+<div><label for="maxPrice">Max price</label><select id="maxPrice"><option value="0">No limit</option><option value="5000000">₹50 Lakh</option><option value="10000000">₹1 Crore</option><option value="20000000">₹2 Crore</option></select></div>
+<div><label for="sort">Sort</label><select id="sort"><option value="priceAsc">Price low→high</option><option value="priceDesc">Price high→low</option><option value="areaDesc">Area largest</option><option value="bedsDesc">Bedrooms most</option></select></div>
+<label style="align-self:end"><input type="checkbox" id="favOnly" style="width:auto"> Favourites only (<span id="favCount">0</span>)</label>
+</section>
+<p id="resultCount" aria-live="polite"></p>
+<section class="grid" id="grid"></section>
+</main>
+<dialog id="detail"><div class="dlg" id="detailBody"></div></dialog>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
